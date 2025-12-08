@@ -28,7 +28,7 @@ Use your host computer to SSH into the device:
 ```bash
 ssh aim@<device_ip_address>
 ```
-Default password:aim123
+Default password: aim123
 
 ---
 
